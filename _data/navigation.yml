@@ -1,25 +1,17 @@
-# main links links
+# Main navigation links
 main:
-  - title: "Doctoral Dissertation"
-    url: /doctoral-dissertation/  
-  
   - title: "Publications"
     url: /publications/
 
-  #- title: "Talks"
-  #  url: /talks/    
+  - title: "Projects"
+    url: /projects/
+
+  - title: "Dissertation"
+    url: /doctoral-dissertation/
 
   - title: "Teaching"
-    url: /teaching/    
-    
-  #- title: "Portfolio"
-  #  url: /portfolio/
-        
-  #- title: "Blog Posts"
-  #  url: /year-archive/
-    
+    url: /teaching/
+
   - title: "CV"
     url: /cv/
-    
-  #- title: "Guide"
-  #  url: /markdown/
+

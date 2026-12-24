@@ -1,12 +1,15 @@
 ---
-title: "Teaching Assistant Fall 2020"
+title: "Teaching Assistant — Introduction to Machine Learning"
 collection: teaching
-type: "Undergraduate course"
+type: "Undergraduate Course"
 permalink: /teaching/2020-fall-teaching
-venue: "Electrical, Electronic, and Computer Engineering Department, University of Ulsan, South Korea"
+venue: "Department of Electrical, Electronic, and Computer Engineering, University of Ulsan"
+period: "Fall 2020"
 date: 2020-09-01
 location: "Ulsan, South Korea"
+excerpt: "Managed undergraduate lab sessions for 40 students in Introduction to Machine Learning, designing foundational coding exercises and grading rubrics."
 ---
 
-* Initiated my role as a Teaching Assistant alongside Professor Yoon Seokhoon for the "Introduction to Machine Learning" course, managing the lab sessions for 40 students.
-* Developed a suite of lab materials tailored for hands-on learning, including coding exercises and slides. Prioritized student engagement through responsive support, addressing all inquiries and guiding assignments with detailed feedback to nurture understanding and skills in machine learning fundamentals.
+* Served as Teaching Assistant alongside Professor Seokhoon Yoon for *Introduction to Machine Learning*, managing laboratory sessions for 40 undergraduate students.
+* Created foundational hands-on lab materials, including Python coding exercises and instructional slides.
+* Supported student learning through responsive Q&A and thorough assignment feedback.

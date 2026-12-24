@@ -7,6 +7,9 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
+<p class="section-intro">My teaching focuses on combining rigorous machine learning foundations with hands-on implementation in Python, PyTorch, TensorFlow, and applied data analytics.</p>
+
+{% assign sorted_teaching = site.teaching | sort: "date" | reverse %}
+{% for post in sorted_teaching %}
   {% include archive-single.html %}
 {% endfor %}

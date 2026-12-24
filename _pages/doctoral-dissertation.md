@@ -1,26 +1,48 @@
 ---
 layout: archive
-title: "Human Mobility Prediction and Application in Mobile Crowd Sensing"
+title: "Doctoral Dissertation"
 permalink: /doctoral-dissertation/
-date: 2023-12-01
-venue: 'University of Ulsan, Ulsan, South Korea'
 author_profile: true
 ---
+
 {% include base_path %}
 
+<div class="dissertation-hero">
+  <span class="badge badge--journal">Ph.D. Dissertation · 2023</span>
+  <h2>Human Mobility Prediction and Application in Mobile Crowd Sensing</h2>
+  <p class="dissertation-hero__meta">
+    <strong>Author:</strong> Quan T. Ngo &nbsp;·&nbsp;
+    <strong>Institution:</strong> Department of Electrical, Electronic, and Computer Engineering, University of Ulsan, South Korea &nbsp;·&nbsp;
+    <strong>Date:</strong> December 2023 (Degree Conferred February 2024)
+  </p>
+  <div class="pub-card__actions">
+    <a class="pill-btn pill-btn--primary" href="https://ulsan.dcollection.net/public_resource/pdf/200000728540_20240327111623.pdf" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-pdf fa-fw" aria-hidden="true"></i> Download Full Dissertation (PDF)</a>
+    <a class="pill-btn" href="https://ulsan.dcollection.net/srch/srchDetail/200000728540?searchWhere1=all&insCode=248009&searchKeyWord1=Human+Mobility+Prediction+and+Application+in+Mobile+Crowd+Sensing" target="_blank" rel="noopener noreferrer"><i class="fas fa-university fa-fw" aria-hidden="true"></i> University of Ulsan Repository</a>
+  </div>
+</div>
 
-This dissertation focuses on human mobility prediction and its application in Mobile Crowd Sensing (MCS). The research addresses two main challenges: developing accurate human mobility prediction models and applying these predictions to enhance MCS systems. Two frameworks are proposed to achieve these goals.
+## Abstract
 
-The first framework focuses on location prediction, introducing a two-phase approach that considers both the individual’s and their companions’ mobility patterns. It uses spatial closeness and person ID embedding vectors to identify companions and a stacked autoencoder to handle dimensionality. A bidirectional recurrent neural network model is then used to forecast future locations.
+This dissertation investigates human mobility prediction and its practical application in Mobile Crowd Sensing (MCS). It addresses two interconnected challenges: designing accurate human mobility forecasting models and leveraging those predictions to optimize worker recruitment under real-world budget constraints.
 
-The second framework, named ‘Context-Aware Worker Recruitment based on a Mobility Prediction Model’ (CAMP), aims to efficiently select workers for MCS tasks. It predicts future worker locations and selects a group of workers to carry out tasks. CAMP improves upon traditional approaches by enhancing worker mobility prediction using a recurrent neural network-based model and introducing a weighted-utility algorithm for worker selection.
+### Key Contributions
 
-The performance of these frameworks was evaluated across diverse datasets, demonstrating higher predictive accuracy and more successful task completion within budget constraints compared to alternatives.
+1. **Companion-Assisted Human Location Prediction**  
+   Introduces a two-phase prediction framework that models both individual trajectories and companion mobility patterns. Spatial proximity and person-ID embeddings are used to identify mobility companions, a stacked autoencoder reduces high-dimensional representations, and a bidirectional recurrent neural network forecasts future locations.
 
-**Recommended citation:** 'Quan T. Ngo. (2023). "Human Mobility Prediction and Application in Mobile Crowd Sensing", Doctoral dissertation, University of Ulsan, Ulsan, South Korea'
+2. **Context-Aware Worker Recruitment for Mobile Crowd Sensing (CAMP)**  
+   Proposes *Context-Aware Worker Recruitment based on a Mobility Prediction Model (CAMP)* to select efficient worker groups for spatial-temporal MCS tasks. CAMP pairs recurrent mobility forecasting with a weighted-utility selection algorithm to maximize task completion within budget constraints.
 
+Evaluated across diverse real-world mobility datasets, both frameworks demonstrate consistently higher predictive accuracy and improved task completion efficiency compared to existing baselines.
 
+## Recommended Citation
 
-**[See the paper information here](https://ulsan.dcollection.net/srch/srchDetail/200000728540?searchWhere1=all&insCode=248009&searchKeyWord1=Human+Mobility+Prediction+and+Application+in+Mobile+Crowd+Sensing&query=%28ins_code%3A248009%29+AND++%2B%28%28all%3Ahuman%2Bmobility%2Bprediction%2Band%2Bapplication%2Bin%2Bmobile%2Bcrowd%2Bsensing%29%29&navigationSize=10&start=0&pageSize=10&searthTotalPage=0&rows=10&ajax=false&pageNum=1&searchText=%5B%EC%A0%84%EC%B2%B4%3A%3Cspan+class%3D%22point1%22%3EHuman+Mobility+Prediction+and+Application+in+Mobile+Crowd+Sensing%3C%2Fspan%3E%5D&sortField=score&searchTotalCount=0&sortDir=desc)**
+<div class="citation-box">
+  Quan T. Ngo. (2023). <em>"Human Mobility Prediction and Application in Mobile Crowd Sensing."</em> Doctoral Dissertation, Department of Electrical, Electronic, and Computer Engineering, University of Ulsan, Ulsan, South Korea.
+</div>
 
-**[Download paper here](https://ulsan.dcollection.net/public_resource/pdf/200000728540_20240327111623.pdf)**
+## Related Publications
+
+- **Companion Mobility to Assist in Future Human Location Prediction** — *IEEE Access*, vol. 10, pp. 68111–68125, 2022. ([Details]({{ base_path }}/publication/2022-06-01-companion-mobility))
+- **A Low Cost Decentralized Future Contacts Prediction Model Using Wi-Fi Traces** — *IEEE Transactions on Mobile Computing*, vol. 21, no. 11, pp. 3807–3821, 2022. ([Details]({{ base_path }}/publication/2022-11-01-wifi-traces-prediction))
+- **Context-Aware Worker Recruitment for Mobile Crowd Sensing Based on Mobility Prediction** — *IEEE Access*, vol. 11, pp. 92353–92364, 2023. ([Details]({{ base_path }}/publication/2023-08-01-context-aware-worker-recruitment))

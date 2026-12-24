@@ -1,42 +1,23 @@
 {% include base_path %}
 
-{% if post.header.teaser %}
-  {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-{% else %}
-  {% assign teaser = site.teaser %}
-{% endif %}
-
 {% if post.id %}
   {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
 {% else %}
   {% assign title = post.title %}
 {% endif %}
 
-<div class="{{ include.type | default: "list" }}__item">
-  <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <li>
-    {% if include.type == "grid" and teaser %}
-      <div class="archive__item-teaser">
-        <img src=
-          {% if teaser contains "://" %}
-            "{{ teaser }}"
-          {% else %}
-            "{{ teaser | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="">
-      </div>
+<li class="cv-list__item">
+  <div class="cv-list__header">
+    <strong><a href="{{ base_path }}{{ post.url }}">{{ title }}</a></strong>
+    {% if post.collection == 'publications' and post.paperurl %}
+      <a class="cv-list__link" href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">[{% if post.category == 'patent' %}Patent{% else %}DOI{% endif %}]</a>
     {% endif %}
-    <h3 class="archive__item-title" itemprop="headline">
-      {% if post.link %}
-        <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
-      {% else %}
-        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
-      {% endif %}
-    </h3>
-    {% if post.read_time %}
-      <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
-    {% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description">{{ post.citation }}</p> {% endif %}
-    </li>
- </article>
-</div>
+  </div>
+  {% if post.collection == 'publications' and post.citation %}
+    <div class="cv-list__detail">{{ post.citation }}</div>
+  {% elsif post.collection == 'teaching' %}
+    <div class="cv-list__detail">{{ post.type }} · <em>{{ post.venue }}</em>{% if post.period %} ({{ post.period }}){% elsif post.date %} ({{ post.date | date: "%Y" }}){% endif %}</div>
+  {% elsif post.venue %}
+    <div class="cv-list__detail"><em>{{ post.venue }}</em>{% if post.date %}, {{ post.date | date: "%Y" }}{% endif %}</div>
+  {% endif %}
+</li>
