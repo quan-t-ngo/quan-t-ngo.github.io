@@ -1,13 +1,13 @@
 ---
-title: "[Patent] Method and Device for Transfer Learning-based Facial Expression Recognition Using Weighted Cluster Loss"
+title: "Method and Device for Transfer Learning-Based Facial Expression Recognition Using Weighted Cluster Loss"
+category: patent
 collection: publications
 permalink: /publication/2022-09-01-transfer-learning-facial-expression
-excerpt: 'This patent describes a novel method and device for facial expression recognition utilizing transfer learning and weighted cluster loss techniques.'
+excerpt: "Registered Korean patent covering a transfer learning-based facial expression recognition method and device utilizing weighted cluster loss."
 date: 2022-09-01
-venue: 'Korean Patent'
-paperurl: 'https://patents.google.com/patent/KR102441185B1/en?oq=KR102441185B1'
-citation: 'Seokhoon Yoon, Quan T. Ngo. (2022). "Method and Device for Transfer Learning-based Facial Expression Recognition Using Weighted Cluster Loss", Korean Patent No. 10-2441185.'
+venue: "Korean Patent No. 10-2441185"
+paperurl: "https://patents.google.com/patent/KR102441185B1/en"
+citation: 'Seokhoon Yoon and Quan T. Ngo. (2022). "Method and Device for Transfer Learning-Based Facial Expression Recognition Using Weighted Cluster Loss." Korean Patent No. 10-2441185.'
 ---
-This patent introduces an innovative approach to facial expression recognition, leveraging the power of transfer learning combined with weighted cluster loss to enhance accuracy and performance.
 
-[View patent here](https://patents.google.com/patent/KR102441185B1/en?oq=KR102441185B1)
+This patent covers a method and apparatus for facial expression recognition that combines deep transfer learning with a weighted cluster loss objective to achieve robust classification across imbalanced facial expression datasets.

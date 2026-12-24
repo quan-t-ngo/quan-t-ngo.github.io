@@ -1,16 +1,64 @@
 ---
 permalink: /
-title: "About me"
+title: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Following the successful completion of my Ph.D. studies at the Department of Electrical, Electronic and Computer Engineering (EECE) at the University of Ulsan, South Korea, I'm thrilled to embark on a new chapter as a postdoctoral researcher at AMNIS Labs. My academic journey began with a foundational Bachelor of Engineering (B.E.) degree in Electronics and Telecommunications Engineering from The University of Danang, University of Science and Technology in Vietnam (2016). This experience instilled a strong interest in exploring the intricacies of hardware and software systems.
+{% include base_path %}
 
-My current research endeavors delve into two captivating areas. The first focuses on task offloading, a technique that optimizes performance by strategically distributing computational tasks across multiple computing resources. This involves leveraging algorithms and communication protocols to ensure efficient workload management and minimize bottlenecks within distributed systems. In essence, we aim to achieve parallel processing by intelligently assigning tasks based on factors like processing power and resource availability.
+I am **Quan T. Ngo**, a **Lecturer–Researcher** at the Faculty of Artificial Intelligence, **FPT University**, Da Nang, Vietnam.
 
-The second area explores the burgeoning field of smart trading and robo-advisory systems. Here, the objective is to develop intelligent tools that can empower individuals to make informed investment decisions. These systems leverage machine learning algorithms and data analysis techniques to extract insights from vast datasets in the financial markets. However, it's crucial to emphasize that these tools are intended to be educational resources, not replacements for the expertise of qualified financial advisors.
+I earned my **Ph.D. in Electrical, Electronic, and Computer Engineering** (M.S.–Ph.D. Integrated Program) from the **University of Ulsan**, South Korea (2024), where I conducted research at AMNIS Lab and subsequently served as a Postdoctoral Researcher. Prior to that, I received my **B.E. in Electronics and Telecommunications Engineering** from the Faculty of Advanced Science and Technology (FAST), **The University of Danang – University of Science and Technology**, Vietnam (2016).
 
-Both research projects share a common thread: the desire to leverage advancements in computer science to enhance the efficiency and accessibility of complex systems. Whether it's optimizing distributed computing or demystifying the financial landscape, my research is driven by a passion for innovation and a commitment to making a real-world impact.
+My research bridges deep learning and intelligent networked systems, with publications across venues including *Scientific Reports*, *IEEE Transactions on Mobile Computing*, *IEEE Access*, *Sensors*, and *Journal of Risk and Financial Management*, along with a registered Korean patent.
+
+## Research Interests
+
+<div class="interest-grid">
+  <div class="interest-card">
+    <div class="interest-card__icon"><i class="fas fa-network-wired" aria-hidden="true"></i></div>
+    <h3>Distributed, Edge &amp; Wireless Intelligence</h3>
+    <p>Proactive task offloading, cluster workload modeling, and deep-learning cooperative spectrum sensing using CNN, GNN, and Transformer architectures.</p>
+  </div>
+  <div class="interest-card">
+    <div class="interest-card__icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+    <h3>Trustworthy &amp; Privacy-Preserving AI</h3>
+    <p>Privacy threats and defenses in distributed machine learning, including model inversion and gradient leakage attacks in federated learning.</p>
+  </div>
+  <div class="interest-card">
+    <div class="interest-card__icon"><i class="fas fa-route" aria-hidden="true"></i></div>
+    <h3>Human Mobility &amp; Mobile Crowd Sensing</h3>
+    <p>Next-location prediction, companion mobility modeling, decentralized contact forecasting, and context-aware worker recruitment.</p>
+  </div>
+  <div class="interest-card">
+    <div class="interest-card__icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+    <h3>Applied Deep Learning &amp; FinTech AI</h3>
+    <p>Multimodal financial forecasting via graph diffusion and sentiment fusion, computer vision (facial expression recognition, object detection), and intelligent decision systems.</p>
+  </div>
+</div>
+
+## Recent Highlights
+
+<ul class="news-list">
+  <li><span class="news-date">2026</span> Paper <em>"A Multi-Branch Network for Cooperative Spectrum Sensing via Attention-Based and CNN Feature Fusion"</em> published in <strong>Scientific Reports</strong>.</li>
+  <li><span class="news-date">2025</span> Conference paper <em>"Hierarchical Deep Learning for Multi-PU Cooperative Spectrum Sensing"</em> published in <strong>NCIC 2025</strong> (Springer LNEE).</li>
+  <li><span class="news-date">2025</span> Paper <em>"DASF-Net: A Multimodal Framework for Stock Price Forecasting with Diffusion-Based Graph Learning and Optimized Sentiment Fusion"</em> published in <strong>Journal of Risk and Financial Management</strong>.</li>
+  <li><span class="news-date">2024</span> Paper <em>"Efficient Task Offloading Decision Based on Task Size Prediction Model and Genetic Algorithm"</em> published in <strong>IJIBC</strong>.</li>
+  <li><span class="news-date">2024</span> Conferred Ph.D. in Electrical, Electronic, and Computer Engineering from the <strong>University of Ulsan</strong>, South Korea.</li>
+</ul>
+
+## Selected Recent Publications
+
+{% assign recent_pubs = site.publications | sort: "date" | reverse %}
+{% for post in recent_pubs limit:4 %}
+  {% include archive-single.html %}
+{% endfor %}
+
+<p class="view-all-link"><a class="pill-btn pill-btn--primary" href="{{ base_path }}/publications/">View All Publications &amp; Patents &rarr;</a></p>
+
+## Collaboration &amp; Mentoring
+
+I welcome collaborations with researchers, industry partners, and motivated students interested in **Artificial Intelligence, Deep Learning, Wireless/Edge Intelligence, Trustworthy ML, and Applied Data Science**. Feel free to explore my work on [Google Scholar]({{ site.author.googlescholar }}), [ORCID]({{ site.author.orcid }}), and [GitHub](https://github.com/{{ site.author.github }}).

@@ -30,25 +30,39 @@ layout: default
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock-o" aria-hidden="true"></i> {% include read-time.html %}</p>
           {% endif %}
-        {% if page.modified %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
-        {% endif %}
-        
-        {% if page.collection == 'teaching' %}
-          <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
-        {% elsif page.venue and page.date %}
-          <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
-        {% elsif page.date %}
-          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
-        {% endif %}
-        
-             
-        {% if page.citation and page.paperurl %}
-          <p>Recommended citation: {{ page.citation }} <a href="{{ page.paperurl }}"><u>{{ page.paperurl }}</u></a></p>
-        {% elsif page.citation %}
-          <p>Recommended citation: {{ page.citation }} </p>
-        {% endif %}
-    
+          {% if page.modified %}
+            <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
+          {% endif %}
+
+          {% if page.collection == 'teaching' %}
+            <p class="page__subtitle">{{ page.type }} · <em>{{ page.venue }}</em>{% if page.period %} · {{ page.period }}{% else %} · {{ page.date | default: "1900-01-01" | date: "%Y" }}{% endif %}</p>
+          {% elsif page.venue and page.date %}
+            <p class="page__subtitle">
+              {% if page.category == 'journal' %}<span class="badge badge--journal">Journal</span>
+              {% elsif page.category == 'conference' %}<span class="badge badge--conference">Conference</span>
+              {% elsif page.category == 'patent' %}<span class="badge badge--patent">Patent</span>{% endif %}
+              Published in <em>{{ page.venue }}</em>, {{ page.date | default: "1900-01-01" | date: "%Y" }}
+            </p>
+          {% elsif page.date %}
+            <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.date | default: "1900-01-01" | date_to_xmlschema }}">{{ page.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
+          {% endif %}
+
+          {% if page.citation %}
+            <div class="citation-box">
+              <strong>Recommended citation:</strong> {{ page.citation }}
+              {% if page.paperurl %}
+                <div class="citation-box__actions">
+                  <a class="pill-btn pill-btn--primary" href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">
+                    {% if page.category == 'patent' %}
+                      <i class="fas fa-certificate fa-fw" aria-hidden="true"></i> View Patent
+                    {% else %}
+                      <i class="fas fa-external-link-alt fa-fw" aria-hidden="true"></i> Access Publication (DOI)
+                    {% endif %}
+                  </a>
+                </div>
+              {% endif %}
+            </div>
+          {% endif %}
         </header>
       {% endunless %}
 

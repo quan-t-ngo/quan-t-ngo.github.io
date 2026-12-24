@@ -8,18 +8,18 @@
 # Site Settings
 locale                   : "en-US"
 title                    : "Quan T. Ngo"
-title_separator          : "-"
+title_separator          : "·"
 name                     : &name "Quan T. Ngo"
-description              : &description "personal description"
-url                      : https://quan-t-ngo.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+description              : &description "Academic homepage of Dr. Quan T. Ngo, Lecturer-Researcher at the Faculty of Artificial Intelligence, FPT University, Da Nang, Vietnam."
+url                      : https://quan-t-ngo.github.io # the base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "quan-t-ngo/quan-t-ngo.github.io"
-teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
+teaser                   : "Quan.jpg" # fallback teaser image placed in /images/
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
-talkmap_link             : false #change to true to add link to talkmap on talks page
+talkmap_link             : false # change to true to add link to talkmap on talks page
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
@@ -62,29 +62,32 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "Quan.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : "Person"
+  name                   : "Quan T. Ngo"
+  links:
+    - "https://github.com/quan-t-ngo"
+    - "https://scholar.google.com/citations?hl=en&user=WmblGdkAAAAJ"
+    - "https://orcid.org/0000-0002-0250-0557"
 
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
+  provider               : false # false (default), "google", "google-universal", "custom"
   google:
     tracking_id          :
 
 
 # Site Author
 author:
-  name             : "Quan T. Ngo"
+  name             : "Quan T. Ngo, Ph.D."
   avatar           : "Quan.jpg"
-  bio              : "Postdoctoral Researcher | AMNIS Labs | Electrical, Electronic, and Computer Engineering Department | The University of Ulsan, South Korea"
-  location         : "Ulsan, Korea"
-  employer         :
+  bio              : "Lecturer–Researcher at the Faculty of Artificial Intelligence, FPT University"
+  location         : "Da Nang, Vietnam"
+  employer         : "FPT University"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=WmblGdkAAAAJ"
   email            :
@@ -103,7 +106,7 @@ author:
   impactstory      : 
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/0000-0002-0250-0557"
+  orcid            : "https://orcid.org/0000-0002-0250-0557"
   pinterest        :
   soundcloud       :
   stackoverflow    : 
@@ -182,10 +185,10 @@ collections:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
@@ -199,9 +202,9 @@ defaults:
       layout: single
       author_profile: true
       read_time: true
-      comments: true
-      share: true
-      related: true
+      comments: false
+      share: false
+      related: false
   # _pages
   - scope:
       path: ""
@@ -216,8 +219,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      share: false
+      comments: false
   # _publications
   - scope:
       path: ""
@@ -225,8 +228,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      share: false
+      comments: false
   # _portfolio
   - scope:
       path: ""
@@ -234,8 +237,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comment: true
+      share: false
+      comment: false
   # _talks
   - scope:
       path: ""
@@ -243,7 +246,7 @@ defaults:
     values:
       layout: talk
       author_profile: true
-      share: true
+      share: false
 
 # Sass/SCSS
 sass:
@@ -255,7 +258,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: America/Los_Angeles # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Asia/Ho_Chi_Minh # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 
 # Plugins

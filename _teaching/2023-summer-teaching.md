@@ -1,13 +1,15 @@
 ---
-title: "Teaching Assistant Summer 2023"
+title: "Teaching Assistant — Intensive Machine Learning Course"
 collection: teaching
-type: "Special course in Machine Learning"
+type: "Special Course in Machine Learning"
 permalink: /teaching/2023-summer-teaching
-venue: "Electrical, Electronic, and Computer Engineering Department, University of Ulsan, South Korea"
+venue: "Department of Electrical, Electronic, and Computer Engineering, University of Ulsan"
+period: "Summer 2023"
 date: 2023-07-01
 location: "Ulsan, South Korea"
+excerpt: "Assisted Prof. Seokhoon Yoon in an intensive 2-week Machine Learning course, leading hands-on object detection mini-project labs and assignment evaluation."
 ---
 
-* Collaborated with Professor Yoon Seokhoon as a Teaching Assistant for an intensive 2-week "Machine Learning" course.
-* Developed and organized lab materials tailored for a mini-project on object detection.
-* Provided dedicated support to students, aiding their comprehension of course concepts and grading assignments.
+* Assisted Professor Seokhoon Yoon as Teaching Assistant for an intensive 2-week Machine Learning course.
+* Developed and organized hands-on lab materials and Google Colab workflows for a focused object detection mini-project.
+* Guided students through core machine learning concepts, debugging exercises, and assignment evaluations.
